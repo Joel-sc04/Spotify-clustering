@@ -43,7 +43,7 @@ Dataset files should be placed in the `data/` directory.
 
 ## Project Structure
 
-- `data/`: Original datasets.
+- `data/`: Folder empty; you need to download the files from [Kaggle - Spotify data](https://www.kaggle.com/datasets/yamaerenay/spotify-dataset-19212020-600k-tracks).
 - `notebooks/`: Exploratory analysis and experiments.
 - `src/`: Reusable Python modules.
 - `pyproject.toml`: Project configuration and Python dependencies.
