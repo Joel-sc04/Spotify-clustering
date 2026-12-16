@@ -48,6 +48,7 @@ Dataset files should be placed in the `data/` directory.
 - `src/`: Reusable Python modules.
 - `pyproject.toml`: Project configuration and Python dependencies.
 - `README.md`: Project documentation.
+- `Report.pdf`: The PDF with all the details explained.
 
 ## Installation
 
